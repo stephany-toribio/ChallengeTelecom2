@@ -56,4 +56,5 @@ Comparativa rigurosa de algoritmos para encontrar el mejor predictor:
 
 **Stephany Marilyn Toribio Alvarado**
 * *Data Scientist & Analyst*
+* Expertise: Business Intelligence | Machine Learning | Strategic Planning
 * [LinkedIn](https://www.linkedin.com/in/stephany-marilyn-toribio-alvarado-47080b303/) | [Portafolio](https://stephany-toribio.github.io/MWeb/)
